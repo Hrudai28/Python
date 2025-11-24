@@ -1,0 +1,2 @@
+Hello JALA!
+This is a text file.
